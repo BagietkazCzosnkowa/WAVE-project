@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "a7f735e4eb1b8965",
+        "id": "0689f18ecfb46cf4",
         "type": "tabs",
         "children": [
           {
-            "id": "e6337c4fd1b015a5",
+            "id": "be4bb1a6d5823f1f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "initial-documentation/README.md",
+                "file": "initial-documentation/project-assumptions/General.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "General"
             }
           }
         ]
@@ -46,7 +46,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Pliki"
+              "title": "Files"
             }
           },
           {
@@ -179,19 +179,23 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Otwórz okno szybkiego wyboru": false,
-      "graph:Otwórz podgląd grafu": false,
-      "canvas:Stwórz nową tablicę": false,
-      "daily-notes:Otwórz dzisiejszy dziennik": false,
-      "templates:Wstaw szablon": false,
-      "command-palette:Otwórz paletę poleceń": false,
-      "bases:Stwórz nową bazę danych": false
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
     }
   },
-  "active": "e6337c4fd1b015a5",
+  "active": "be4bb1a6d5823f1f",
   "lastOpenFiles": [
-    "Bez nazwy.md",
+    "initial-documentation/project-assumptions/General.md",
+    "initial-documentation/project-assumptions/ASV.md",
     "initial-documentation/README.md",
+    "initial-documentation/project-assumptions",
+    "initial-documentation/project-assumptions.md",
+    "Bez nazwy.md",
     "initial-documentation",
     "Witaj.md"
   ]
