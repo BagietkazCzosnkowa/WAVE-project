@@ -13,3 +13,11 @@ I started work, set-up repository, both on GitHub and on mu laptop. Then went th
 ## December 07 2026: "Stop producing documentation, start CAD"
 
 With some advice from my more experienced colleagues i ended general assumptions and i can get to CAD-ing. Telling the truth, i HAVE to go CAD-ing if I want to have it printed in school before Christmas. So commit documentation, and Inventor, it's your time.
+
+Okey, work on master float started. Let's do it properly, with all parametrization and all of that.
+
+I came into consideration, that making prow by feel is not a good idea, and it's time to educate myself, but, not necessarily right now. Good night. 
+
+To do tomorrow:
+- Check how to make a proper prow
+- Make it
