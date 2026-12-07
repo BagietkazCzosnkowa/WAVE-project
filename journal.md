@@ -24,3 +24,5 @@ To do tomorrow:
 - Check how to make a proper prow
 - Make it
 Time: 2.4h
+
+![](https://fabricate.hackclub-assets.com/990d4599c2090c074237f5fdfcd7981db97e8dacbdb1a2e559d53c2e53720ffe/image-png/Zrzut%20ekranu%202026-12-07%20202643.png)
