@@ -3,7 +3,7 @@ title: WAVE - Water Autonomous Vechicle Ecosystem
 github: https://github.com/BagietkazCzosnkowa/WAVE-project
 description: A POC of ASV for marine data collection
 created_at: 2026-12-05
-total_time: 3.1h
+total_time: 6.1h
 ---
 ## December 05 2026: "The Start"
 I started work, set-up repository, both on GitHub and on mu laptop. Then went the initial reaserch, and i started makeing project assumptions, mainly based on what i had in my brain before, but it was seriously organised. For photo i can sadly offer you only my repo on GitHUb for now, i hope it counts. 
@@ -40,3 +40,17 @@ Look at this beauty, before it is covered in mounting points and other staff.
 ![](https://fabricate.hackclub-assets.com/c8ae1d7710d9a837ce0e8ed1aae91e6f6b7e016510b0c0438576d4e0838517f9/image-png/image.png)
 
 Okey, next step is to plan how it will be cut to print it. And hot to stick it together. That is the reason, why i made a big hole inside. I preferably would like to have all screws inside, not outside. 
+
+Let's do the rail for thruster. It looks like better idea then punching holes through the hull.
+
+Making the rail.
+
+Decided to change from rail to adapter.
+
+So, it didn't work out as well as I wanted, but, it's high time to stop for today. 
+
+Final state:
+
+![](https://fabricate.hackclub-assets.com/ce0586a9466989ba3f61748ae3d152946b6b593b829e64254813f4562adbc351/image-png/image.png)
+
+Time: 3h
