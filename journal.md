@@ -26,3 +26,17 @@ To do tomorrow:
 Time: 2.4h
 
 ![](https://fabricate.hackclub-assets.com/990d4599c2090c074237f5fdfcd7981db97e8dacbdb1a2e559d53c2e53720ffe/image-png/Zrzut%20ekranu%202026-12-07%20202643.png)
+
+## December 08 2026 - "Maybe this time it will work"
+
+It's another day and another opportunity to screw up geometry in CAD. let's go!
+
+Turns out, that it's not too complex geometry, but wrong settings. Who would have guess...
+
+I experienced a flash of genius, and decided not to make any work on complex prow, because it isn't needed. Better leave it, like it is now, with exception for fillets.
+
+Look at this beauty, before it is covered in mounting points and other staff. 
+
+![](https://fabricate.hackclub-assets.com/c8ae1d7710d9a837ce0e8ed1aae91e6f6b7e016510b0c0438576d4e0838517f9/image-png/image.png)
+
+Okey, next step is to plan how it will be cut to print it. And hot to stick it together. That is the reason, why i made a big hole inside. I preferably would like to have all screws inside, not outside. 

@@ -41,6 +41,8 @@ Target is to get something over 10 Ah and preferably 12V.
 ## Propulsion:
 Double underwater thrusters. This solution is definitely less complex, then own-made propulsion, with grommets, shafts, motors and controllers. 
 
+08.12.2026 - After quick internet search i decided to go with ApisQueen U01 underwater thrusters. They have acceptable price, and can go with ESC included.  
+
 ## Steering:
 Differential steering, using double thrusters.
 
