@@ -3,7 +3,7 @@ title: WAVE - Water Autonomous Vechicle Ecosystem
 github: https://github.com/BagietkazCzosnkowa/WAVE-project
 description: A POC of ASV for marine data collection
 created_at: 2026-12-05
-total_time: 6.1h
+total_time: 8.7h
 ---
 ## December 05 2026: "The Start"
 I started work, set-up repository, both on GitHub and on mu laptop. Then went the initial reaserch, and i started makeing project assumptions, mainly based on what i had in my brain before, but it was seriously organised. For photo i can sadly offer you only my repo on GitHUb for now, i hope it counts. 
@@ -54,3 +54,20 @@ Final state:
 ![](https://fabricate.hackclub-assets.com/ce0586a9466989ba3f61748ae3d152946b6b593b829e64254813f4562adbc351/image-png/image.png)
 
 Time: 3h
+
+## December 09 2026  - "Adapter, mounting anchors and rest of that staff."
+
+Today's plan: Re-do adapter, because it's not good, add mounting anchors for platform and some hatch for top of the float, 
+
+After some redesign both mounter and thruster are on it's place and are looking well. 
+
+![](https://fabricate.hackclub-assets.com/5a5afc29f0cf28f82abcff6da98c5eb4d08a454b3214b041f1b8114385301a0f/image-png/image.png)
+
+
+Hatch is made, only holes for screws to add. 
+
+And it's ready. For today it's over, I am tired. Last view for you:
+
+![](https://fabricate.hackclub-assets.com/691018b84c9c9dd7864fc49577d98e3dce0201b208c34cedf718e4628986e26b/image-png/image.png)
+
+And goodbye for today.

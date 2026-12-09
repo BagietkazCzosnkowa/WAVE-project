@@ -13,3 +13,4 @@ Main workflow looks like: WMCP plans mission -> ASV collects data -> WIC formats
 Target operational area of WAVE POC is freshwater lakes, with good to ideal weather conditions, which are deeper then 30 cm. 
 
 Basic units system used in whole project will be SI, with exception for millimeter, aside meter.
+

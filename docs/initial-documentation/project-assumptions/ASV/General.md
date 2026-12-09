@@ -61,3 +61,7 @@ Keep one ASV below 250$ ~ 1000pln.
 
 ## Endurance:
 It would be nice to get 1-2 hours of battery life.
+
+## Screws:
+M2.5
+M5
