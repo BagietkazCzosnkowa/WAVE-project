@@ -94,3 +94,6 @@ It looks like the float is ready. Time for cutting for 3d printing. Here;s look 
 
 ![](https://fabricate.hackclub-assets.com/b5f2abbe234225a9f1426a87a3c6069f933454d0fc9ba6c7ab65cab80797c4c5/image-png/image.png)
 
+But it's stop for today. I will make it tomorrow. 
+
+TIme: 
