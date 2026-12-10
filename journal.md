@@ -96,4 +96,4 @@ It looks like the float is ready. Time for cutting for 3d printing. Here;s look 
 
 But it's stop for today. I will make it tomorrow. 
 
-TIme: 
+TIme: 2.7 h
