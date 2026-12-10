@@ -65,3 +65,20 @@ It would be nice to get 1-2 hours of battery life.
 ## Screws:
 M2.5
 M5
+
+## Inserts:
+| Parameter                            | M2.5 × 4 × 4               | M5 × 8 × 8                 |
+| ------------------------------------ | -------------------------- | -------------------------- |
+| Insert outer diameter                | 4.0 mm                     | 8.0 mm                     |
+| Insert length                        | 4.0 mm                     | 8.0 mm                     |
+| Hole diameter                        | 3.5 mm                     | 7.4 mm                     |
+| Hole depth (total, from top surface) | 5.0 mm                     | 9.5 mm                     |
+| Seat diameter                        | 4.1 mm                     | 8.1 mm                     |
+| Seat depth                           | 0.5 mm                     | 1.0 mm                     |
+| Edge chamfer at top of seat          | 0.3 mm × 45°               | 0.5 mm × 45°               |
+| Wall around hole (minimum)           | 2.0 mm                     | 3.0 mm                     |
+| Boss outer diameter (minimum)        | 7.5 mm                     | 14.0 mm                    |
+| Perimeters (minimum)                 | 3                          | 4                          |
+| Test hole sizes                      | 3.4 / 3.5 / 3.6 / 3.7 mm   | 7.3 / 7.4 / 7.5 / 7.6 mm   |
+| Screw length                         | clamped thickness + 3–4 mm | clamped thickness + 6–8 mm |
+

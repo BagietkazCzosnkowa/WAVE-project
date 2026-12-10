@@ -27,3 +27,5 @@ And added.
 ![](https://fabricate.hackclub-assets.com/691018b84c9c9dd7864fc49577d98e3dce0201b208c34cedf718e4628986e26b/image-png/image.png)
 
 There is left holes for cables from thruster, mountings for platform, and it's quite ready to beeing prepared to printing. Oh, I have to add screws and inserts also I think. 
+
+After some internet search, I should add more screws, and resize holes for inserts. 

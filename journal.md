@@ -71,3 +71,26 @@ And it's ready. For today it's over, I am tired. Last view for you:
 ![](https://fabricate.hackclub-assets.com/691018b84c9c9dd7864fc49577d98e3dce0201b208c34cedf718e4628986e26b/image-png/image.png)
 
 And goodbye for today.
+## December 10 2026: "Finishing touches on floats"
+
+Let's add mounts.
+
+And mounts added. Look:
+
+![](https://fabricate.hackclub-assets.com/827227d324c8e6041bd5892d0d9b14c715ae2875fdfce08a7f7ad11c3db2015e/image-png/image.png)
+
+
+Is't it beautiful? Now, lets look, how to include inserts in build, and redefine absolutely everything that has any connection with mounting things in that design.
+
+After some search i went to decision, to use only two screws in my project, M2.5 and M5. I ended with a small table in ASV project assumptions, to redesign holes in a consistent way.
+
+Okey, after some thought(and internet search) it looks like, i should add more screws to hatch, and definitely prepare holes for inserts. 
+
+It takes much more time, then I thinked. I had to make serious changes to the hatch, and, obviously, it launched an attack of errors, and blunders in geometry projections. 
+
+Okay, I ended. What more do I need for the float? Holes for cables from thruster.
+
+It looks like the float is ready. Time for cutting for 3d printing. Here;s look of ready float:
+
+![](https://fabricate.hackclub-assets.com/b5f2abbe234225a9f1426a87a3c6069f933454d0fc9ba6c7ab65cab80797c4c5/image-png/image.png)
+
