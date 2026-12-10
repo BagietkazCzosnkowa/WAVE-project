@@ -3,7 +3,7 @@ title: WAVE - Water Autonomous Vechicle Ecosystem
 github: https://github.com/BagietkazCzosnkowa/WAVE-project
 description: A POC of ASV for marine data collection
 created_at: 2026-12-05
-total_time: 8.7h
+total_time: 11.4h
 ---
 ## December 05 2026: "The Start"
 I started work, set-up repository, both on GitHub and on mu laptop. Then went the initial reaserch, and i started makeing project assumptions, mainly based on what i had in my brain before, but it was seriously organised. For photo i can sadly offer you only my repo on GitHUb for now, i hope it counts. 
