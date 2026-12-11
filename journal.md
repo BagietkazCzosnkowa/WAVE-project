@@ -103,3 +103,15 @@ TIme: 2.7 h
 I will cut in into pieces, and prepare to printing of first parts, most probably adapter and hatch. 
 
 Okey, hatch is cut. for now i will try only hatch and adapter, main body will have to wait a bit more. Let's go to slicer, but first commit. 
+
+I had to download it. I Use Prusa Slicer, and, for now, Creality Ender V3 SE +. 
+
+And all cut, and exported. To printing we go. 
+
+![](https://fabricate.hackclub-assets.com/e827c65050cc93b1bf6afe8b46d29f89eacc3198ea85185a0be5a9dd46b964d4/image-png/image.png)
+
+And one photo from first layer:
+
+![](https://fabricate.hackclub-assets.com/652fa24a23baf1ed9f86e928b0c32be2649e1559552a2b4269202262fb9835f5/image-jpeg/IMG_20261211_150915795.jpg)
+
+Time: 1.5 h
