@@ -97,3 +97,9 @@ It looks like the float is ready. Time for cutting for 3d printing. Here;s look 
 But it's stop for today. I will make it tomorrow. 
 
 TIme: 2.7 h
+
+## December 11 2026 pt. 1: "Preparing for print"
+
+I will cut in into pieces, and prepare to printing of first parts, most probably adapter and hatch. 
+
+Okey, hatch is cut. for now i will try only hatch and adapter, main body will have to wait a bit more. Let's go to slicer, but first commit. 
