@@ -29,3 +29,6 @@ And added.
 There is left holes for cables from thruster, mountings for platform, and it's quite ready to beeing prepared to printing. Oh, I have to add screws and inserts also I think. 
 
 After some internet search, I should add more screws, and resize holes for inserts. 
+
+All done. Lets prepare it for printing. But i think, that i will make the bow empty inside. 
+Turns out, that to do it, i would have to redesign the whole prone, so, I will let it be as it is rigth now.

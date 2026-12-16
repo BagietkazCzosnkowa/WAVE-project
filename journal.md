@@ -115,3 +115,12 @@ And one photo from first layer:
 ![](https://fabricate.hackclub-assets.com/652fa24a23baf1ed9f86e928b0c32be2649e1559552a2b4269202262fb9835f5/image-jpeg/IMG_20261211_150915795.jpg)
 
 Time: 1.5 h
+
+## December 16 2026: "Start of the platform"
+
+Tasks for today:
+- Prepare float(s) for printing
+- Start the work on platform
+
+Lets start by making two copies of float, for both sides. Short try of redesigning failed, so, let's go to real work. 
+First let's export them to .step format.
