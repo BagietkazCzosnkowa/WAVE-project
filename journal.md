@@ -125,3 +125,4 @@ Tasks for today:
 Lets start by making two copies of float, for both sides. Short try of redesigning failed, so, let's go to real work. 
 First let's export them to .step format.
 Finally, right float is exported. Time for the left one. Good thing is, that i have to, only, flip right.
+And left is exported. It's time for generating g-codes. 
