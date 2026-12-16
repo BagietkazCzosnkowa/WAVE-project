@@ -3,7 +3,7 @@ title: WAVE - Water Autonomous Vechicle Ecosystem
 github: https://github.com/BagietkazCzosnkowa/WAVE-project
 description: A POC of ASV for marine data collection
 created_at: 2026-12-05
-total_time: 11.4h
+total_time: 14.5h
 ---
 ## December 05 2026: "The Start"
 I started work, set-up repository, both on GitHub and on mu laptop. Then went the initial reaserch, and i started makeing project assumptions, mainly based on what i had in my brain before, but it was seriously organised. For photo i can sadly offer you only my repo on GitHUb for now, i hope it counts. 
@@ -126,3 +126,24 @@ Lets start by making two copies of float, for both sides. Short try of redesigni
 First let's export them to .step format.
 Finally, right float is exported. Time for the left one. Good thing is, that i have to, only, flip right.
 And left is exported. It's time for generating g-codes. 
+
+And there is the first one: 
+
+![](https://fabricate.hackclub-assets.com/243ef5a3705221405135e5b06f51265d9b1f10608652cefde4fbd92374489d2a/image-png/image.png)
+
+It's so slow on my laptop. 
+
+Here you have another one:
+
+![](https://fabricate.hackclub-assets.com/884b8a29d5d3e3356caa877e5486537801037e6e36648c9c2d5b7366790cd936/image-png/image.png)
+
+And the last one:
+
+![](https://fabricate.hackclub-assets.com/42ab826d027c8ba07dbdc5d28d7c8c129c6e8352bed59edbb5545fd2db7c7723/image-png/image.png)
+
+
+If you look closely, it is mirrored, for both sides of catamaran. 
+Sadly, I didn't have time to start the work on  platform. It's tomorrows task. 
+Much of this time, is mu laptop struggling with complex curves in the prow.
+
+Time: 3.1h
