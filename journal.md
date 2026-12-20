@@ -3,11 +3,27 @@ title: WAVE - Water Autonomous Vechicle Ecosystem
 github: https://github.com/BagietkazCzosnkowa/WAVE-project
 description: A POC of ASV for marine data collection
 created_at: 2026-12-05
-total_time: 14.5h
+total_time: 17.5h
 ---
 ## December 20 2026: "Platform time"
 
 It's time to make a platform. Let's start by some theoretical work. But firstly, re-arrange journal to be more user-friendly.
+
+Okey, re-arranged, and time for platform.
+
+Current state:
+![](https://fabricate.hackclub-assets.com/267a51f7d20ffd6d8eec77212f8056721f32a52ebbe8e4d06b1b50f82ef1e434/image-png/image.png)
+Hole inside is for mount for battery. 
+
+After some consideration, it has to be much bigger:
+![](https://fabricate.hackclub-assets.com/8a3b9b49782927c3e8b93be378994c08bfc32b1cd8fce7425402100350f65080/image-png/image.png)
+
+And start of work in battery mount:
+![](https://fabricate.hackclub-assets.com/8623bf8b994e847c381a5ce8eedf150044eb4bbc67c8a75e8ccc1aa53a45fa67/image-png/image.png)
+
+I'm done for today. 
+
+Time: 3h
 
 ## December 16 2026: "Start of the platform"
 
