@@ -5,116 +5,9 @@ description: A POC of ASV for marine data collection
 created_at: 2026-12-05
 total_time: 14.5h
 ---
-## December 05 2026: "The Start"
-I started work, set-up repository, both on GitHub and on mu laptop. Then went the initial reaserch, and i started makeing project assumptions, mainly based on what i had in my brain before, but it was seriously organised. For photo i can sadly offer you only my repo on GitHUb for now, i hope it counts. 
+## December 20 2026: "Platform time"
 
-Time: 0.7h
-
-![](https://fabricate.hackclub-assets.com/f125e92db87fab6e5e516d8d2d1f27fcc234c0d356e99fdfd1c3f9b4f06d436a/image-png/image.png)
-
-## December 07 2026: "Stop producing documentation, start CAD"
-
-With some advice from my more experienced colleagues i ended general assumptions and i can get to CAD-ing. Telling the truth, i HAVE to go CAD-ing if I want to have it printed in school before Christmas. So commit documentation, and Inventor, it's your time.
-
-Okey, work on master float started. Let's do it properly, with all parametrization and all of that.
-
-I came into consideration, that making prow by feel is not a good idea, and it's time to educate myself, but, not necessarily right now. Good night. 
-
-To do tomorrow:
-- Check how to make a proper prow
-- Make it
-Time: 2.4h
-
-![](https://fabricate.hackclub-assets.com/990d4599c2090c074237f5fdfcd7981db97e8dacbdb1a2e559d53c2e53720ffe/image-png/Zrzut%20ekranu%202026-12-07%20202643.png)
-
-## December 08 2026 - "Maybe this time it will work"
-
-It's another day and another opportunity to screw up geometry in CAD. let's go!
-
-Turns out, that it's not too complex geometry, but wrong settings. Who would have guess...
-
-I experienced a flash of genius, and decided not to make any work on complex prow, because it isn't needed. Better leave it, like it is now, with exception for fillets.
-
-Look at this beauty, before it is covered in mounting points and other staff. 
-
-![](https://fabricate.hackclub-assets.com/c8ae1d7710d9a837ce0e8ed1aae91e6f6b7e016510b0c0438576d4e0838517f9/image-png/image.png)
-
-Okey, next step is to plan how it will be cut to print it. And hot to stick it together. That is the reason, why i made a big hole inside. I preferably would like to have all screws inside, not outside. 
-
-Let's do the rail for thruster. It looks like better idea then punching holes through the hull.
-
-Making the rail.
-
-Decided to change from rail to adapter.
-
-So, it didn't work out as well as I wanted, but, it's high time to stop for today. 
-
-Final state:
-
-![](https://fabricate.hackclub-assets.com/ce0586a9466989ba3f61748ae3d152946b6b593b829e64254813f4562adbc351/image-png/image.png)
-
-Time: 3h
-
-## December 09 2026  - "Adapter, mounting anchors and rest of that staff."
-
-Today's plan: Re-do adapter, because it's not good, add mounting anchors for platform and some hatch for top of the float, 
-
-After some redesign both mounter and thruster are on it's place and are looking well. 
-
-![](https://fabricate.hackclub-assets.com/5a5afc29f0cf28f82abcff6da98c5eb4d08a454b3214b041f1b8114385301a0f/image-png/image.png)
-
-
-Hatch is made, only holes for screws to add. 
-
-And it's ready. For today it's over, I am tired. Last view for you:
-
-![](https://fabricate.hackclub-assets.com/691018b84c9c9dd7864fc49577d98e3dce0201b208c34cedf718e4628986e26b/image-png/image.png)
-
-And goodbye for today.
-## December 10 2026: "Finishing touches on floats"
-
-Let's add mounts.
-
-And mounts added. Look:
-
-![](https://fabricate.hackclub-assets.com/827227d324c8e6041bd5892d0d9b14c715ae2875fdfce08a7f7ad11c3db2015e/image-png/image.png)
-
-
-Is't it beautiful? Now, lets look, how to include inserts in build, and redefine absolutely everything that has any connection with mounting things in that design.
-
-After some search i went to decision, to use only two screws in my project, M2.5 and M5. I ended with a small table in ASV project assumptions, to redesign holes in a consistent way.
-
-Okey, after some thought(and internet search) it looks like, i should add more screws to hatch, and definitely prepare holes for inserts. 
-
-It takes much more time, then I thinked. I had to make serious changes to the hatch, and, obviously, it launched an attack of errors, and blunders in geometry projections. 
-
-Okay, I ended. What more do I need for the float? Holes for cables from thruster.
-
-It looks like the float is ready. Time for cutting for 3d printing. Here;s look of ready float:
-
-![](https://fabricate.hackclub-assets.com/b5f2abbe234225a9f1426a87a3c6069f933454d0fc9ba6c7ab65cab80797c4c5/image-png/image.png)
-
-But it's stop for today. I will make it tomorrow. 
-
-TIme: 2.7 h
-
-## December 11 2026 pt. 1: "Preparing for print"
-
-I will cut in into pieces, and prepare to printing of first parts, most probably adapter and hatch. 
-
-Okey, hatch is cut. for now i will try only hatch and adapter, main body will have to wait a bit more. Let's go to slicer, but first commit. 
-
-I had to download it. I Use Prusa Slicer, and, for now, Creality Ender V3 SE +. 
-
-And all cut, and exported. To printing we go. 
-
-![](https://fabricate.hackclub-assets.com/e827c65050cc93b1bf6afe8b46d29f89eacc3198ea85185a0be5a9dd46b964d4/image-png/image.png)
-
-And one photo from first layer:
-
-![](https://fabricate.hackclub-assets.com/652fa24a23baf1ed9f86e928b0c32be2649e1559552a2b4269202262fb9835f5/image-jpeg/IMG_20261211_150915795.jpg)
-
-Time: 1.5 h
+It's time to make a platform. Let's start by some theoretical work. But firstly, re-arrange journal to be more user-friendly.
 
 ## December 16 2026: "Start of the platform"
 
@@ -147,3 +40,117 @@ Sadly, I didn't have time to start the work on  platform. It's tomorrows task.
 Much of this time, is mu laptop struggling with complex curves in the prow.
 
 Time: 3.1h
+
+## December 11 2026 pt. 1: "Preparing for print"
+
+I will cut in into pieces, and prepare to printing of first parts, most probably adapter and hatch. 
+
+Okey, hatch is cut. for now i will try only hatch and adapter, main body will have to wait a bit more. Let's go to slicer, but first commit. 
+
+I had to download it. I Use Prusa Slicer, and, for now, Creality Ender V3 SE +. 
+
+And all cut, and exported. To printing we go. 
+
+![](https://fabricate.hackclub-assets.com/e827c65050cc93b1bf6afe8b46d29f89eacc3198ea85185a0be5a9dd46b964d4/image-png/image.png)
+
+And one photo from first layer:
+
+![](https://fabricate.hackclub-assets.com/652fa24a23baf1ed9f86e928b0c32be2649e1559552a2b4269202262fb9835f5/image-jpeg/IMG_20261211_150915795.jpg)
+
+Time: 1.5 h
+
+## December 10 2026: "Finishing touches on floats"
+
+Let's add mounts.
+
+And mounts added. Look:
+
+![](https://fabricate.hackclub-assets.com/827227d324c8e6041bd5892d0d9b14c715ae2875fdfce08a7f7ad11c3db2015e/image-png/image.png)
+
+
+Is't it beautiful? Now, lets look, how to include inserts in build, and redefine absolutely everything that has any connection with mounting things in that design.
+
+After some search i went to decision, to use only two screws in my project, M2.5 and M5. I ended with a small table in ASV project assumptions, to redesign holes in a consistent way.
+
+Okey, after some thought(and internet search) it looks like, i should add more screws to hatch, and definitely prepare holes for inserts. 
+
+It takes much more time, then I thinked. I had to make serious changes to the hatch, and, obviously, it launched an attack of errors, and blunders in geometry projections. 
+
+Okay, I ended. What more do I need for the float? Holes for cables from thruster.
+
+It looks like the float is ready. Time for cutting for 3d printing. Here;s look of ready float:
+
+![](https://fabricate.hackclub-assets.com/b5f2abbe234225a9f1426a87a3c6069f933454d0fc9ba6c7ab65cab80797c4c5/image-png/image.png)
+
+But it's stop for today. I will make it tomorrow. 
+
+TIme: 2.7 h
+
+## December 09 2026  - "Adapter, mounting anchors and rest of that staff."
+
+Today's plan: Re-do adapter, because it's not good, add mounting anchors for platform and some hatch for top of the float, 
+
+After some redesign both mounter and thruster are on it's place and are looking well. 
+
+![](https://fabricate.hackclub-assets.com/5a5afc29f0cf28f82abcff6da98c5eb4d08a454b3214b041f1b8114385301a0f/image-png/image.png)
+
+
+Hatch is made, only holes for screws to add. 
+
+And it's ready. For today it's over, I am tired. Last view for you:
+
+![](https://fabricate.hackclub-assets.com/691018b84c9c9dd7864fc49577d98e3dce0201b208c34cedf718e4628986e26b/image-png/image.png)
+
+And goodbye for today.
+
+Time: 1.1h
+
+## December 08 2026 - "Maybe this time it will work"
+
+It's another day and another opportunity to screw up geometry in CAD. let's go!
+
+Turns out, that it's not too complex geometry, but wrong settings. Who would have guess...
+
+I experienced a flash of genius, and decided not to make any work on complex prow, because it isn't needed. Better leave it, like it is now, with exception for fillets.
+
+Look at this beauty, before it is covered in mounting points and other staff. 
+
+![](https://fabricate.hackclub-assets.com/c8ae1d7710d9a837ce0e8ed1aae91e6f6b7e016510b0c0438576d4e0838517f9/image-png/image.png)
+
+Okey, next step is to plan how it will be cut to print it. And hot to stick it together. That is the reason, why i made a big hole inside. I preferably would like to have all screws inside, not outside. 
+
+Let's do the rail for thruster. It looks like better idea then punching holes through the hull.
+
+Making the rail.
+
+Decided to change from rail to adapter.
+
+So, it didn't work out as well as I wanted, but, it's high time to stop for today. 
+
+Final state:
+
+![](https://fabricate.hackclub-assets.com/ce0586a9466989ba3f61748ae3d152946b6b593b829e64254813f4562adbc351/image-png/image.png)
+
+Time: 3h
+
+## December 07 2026: "Stop producing documentation, start CAD"
+
+With some advice from my more experienced colleagues i ended general assumptions and i can get to CAD-ing. Telling the truth, i HAVE to go CAD-ing if I want to have it printed in school before Christmas. So commit documentation, and Inventor, it's your time.
+
+Okey, work on master float started. Let's do it properly, with all parametrization and all of that.
+
+I came into consideration, that making prow by feel is not a good idea, and it's time to educate myself, but, not necessarily right now. Good night. 
+
+To do tomorrow:
+- Check how to make a proper prow
+- Make it
+Time: 2.4h
+
+![](https://fabricate.hackclub-assets.com/990d4599c2090c074237f5fdfcd7981db97e8dacbdb1a2e559d53c2e53720ffe/image-png/Zrzut%20ekranu%202026-12-07%20202643.png)
+
+## December 05 2026: "The Start"
+I started work, set-up repository, both on GitHub and on mu laptop. Then went the initial reaserch, and i started makeing project assumptions, mainly based on what i had in my brain before, but it was seriously organised. For photo i can sadly offer you only my repo on GitHUb for now, i hope it counts. 
+
+Time: 0.7h
+
+![](https://fabricate.hackclub-assets.com/f125e92db87fab6e5e516d8d2d1f27fcc234c0d356e99fdfd1c3f9b4f06d436a/image-png/image.png)
