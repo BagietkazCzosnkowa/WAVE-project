@@ -5,6 +5,30 @@ description: A POC of ASV for marine data collection
 created_at: 2026-12-05
 total_time: 17.5h
 ---
+## December 22 2026: "More of platform"
+
+Let's continue the work on platform. Now, the battery mount. 
+
+How this will, approximately, look:
+
+![](https://fabricate.hackclub-assets.com/3518fa0812dc54d53aaa6cef18273c501ea7521a36df143454fbac3fe6d633ad/image-png/image.png)
+
+
+What I have after some consideration:
+
+![](https://fabricate.hackclub-assets.com/9d1ecee0d95144c9b7fbfe36c690c88a924459af465df451810c03ccc5d2476a/image-png/image.png)
+
+Time for collars for screws to mount this monstrosity to platform.
+
+And there there are:
+
+![](https://fabricate.hackclub-assets.com/0fe9036f3b0d8a7b9cd4783cac872bd42b30456a7d2d1bccbdef7c305891086b/image-png/image.png)
+
+And that's all for today. Final look, for full assembly:
+
+ ![](https://fabricate.hackclub-assets.com/0d669ef9bc114d23a0cc3be48eee1aade17ea8795feafabb30634d08f6137783/image-png/image.png)
+
+Time: 2.5h
 ## December 20 2026: "Platform time"
 
 It's time to make a platform. Let's start by some theoretical work. But firstly, re-arrange journal to be more user-friendly.
